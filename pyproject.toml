@@ -1,0 +1,11 @@
+[project]
+name = "any-llm-conversation"
+version = "0.1.0"
+description = "Simple conversation script using any-llm library with Platform provider"
+requires-python = ">=3.11"
+dependencies = [
+    "any-llm-sdk[platform,llamafile]"
+]
+
+[tool.setuptools]
+py-modules = []
